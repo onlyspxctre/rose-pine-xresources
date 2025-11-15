@@ -11,32 +11,24 @@
     </a>
 </p>
 
+## What
+
+This is a fork of [rose-pine/xresources](https://github.com/rose-pine/xresources) with better (and saner) mappings for the colors.
+
+## Why
+
+The default mappings for Xresources is garbage. This repository hosts the [terminal.sexy](https://terminal.sexy) variant transpiled from [rose-pine/terminal.app](https://github.com/rose-pine/terminal.app) colorscheme.
+
 ## Usage
 
-Copy the contents of `rose-pine`, `rose-pine-dawn` or `rose-pine-moon` to your `.Xresources` file and execute the following to take effect:
+Use `curl` to download the raw file for the theme you would like to use, and then add `#include "<path-to-rose-pine-variant>"` to your `.Xresources` file.
 
 ```sh
-xrdb ~/.Xresources   
+xrdb ~/.Xresources
 ```
 
 The values can also be copied and imported to colorscheme generators like [terminal.sexy](https://terminal.sexy)
 
 
 ## Gallery
-
-Rosé Pine
-
-![Rosé Pine](https://i.imgur.com/JejU3Fn.png)
-
-Rosé Pine Moon
-
-![Rosé Pine Moon](https://i.imgur.com/JnpFUXo.png)
-
-Rosé Pine Dawn
-
-![Rosé Pine Dawn](https://i.imgur.com/q9bF1xF.png)
-
-## Thanks to
-
-- [harishnkr](https://github.com/harishnkr)
-- [Sarah Allen Reed](https://github.com/sarahallenreed)
+WIP lol

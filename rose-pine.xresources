@@ -4,20 +4,20 @@
 *.cursorColor:  #e0def4
 
 ! black
-*.color0:       #1f1d2e
-*.color8:       #26233a
+*.color0:       #26233a
+*.color8:       #6e6a86
 
 ! red
 *.color1:       #eb6f92
 *.color9:       #eb6f92
 
 ! green
-*.color2:       #f6c177
-*.color10:      #f6c177
+*.color2:       #9ccfd8
+*.color10:      #9ccfd8
 
 ! yellow
-*.color3:       #ebbcba
-*.color11:      #ebbcba
+*.color3:       #f6c177
+*.color11:      #f6c177
 
 ! blue
 *.color4:       #31748f
@@ -28,9 +28,9 @@
 *.color13:      #c4a7e7
 
 ! cyan
-*.color6:       #9ccfd8
-*.color14:      #9ccfd8
+*.color6:       #ebbcba
+*.color14:      #ebbcba
 
 ! white
-*.color7:       #6e6a86
-*.color15:      #908caa
+*.color7:       #e0def4
+*.color15:      #e0def4
